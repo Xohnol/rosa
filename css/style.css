@@ -1,0 +1,17 @@
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  html, body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  #glow { opacity: .55; }
+  #msg {
+    position: fixed; left: 0; right: 0;
+    bottom: calc(6vh + env(safe-area-inset-bottom));
+    padding: 0 16px; text-align: center; color: #ff93a3;
+    font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+    text-shadow: 0 0 12px rgba(255,60,90,.7);
+    opacity: 0; transition: opacity 2.2s ease; pointer-events: none;
+  }
+  #msg.on { opacity: 1; }
+    #msg p  { margin: 0; opacity: .75; font-size: clamp(13px, 2.4vw, 17px); letter-spacing: .08em; }
+  #hint { position: fixed; top: 12px; right: 14px; font: 12px ui-monospace, monospace; color: #ffffff30; }
