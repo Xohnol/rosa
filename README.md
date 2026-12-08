@@ -32,8 +32,3 @@ Aggiungi `?t=6.5` all'URL per bloccare l'animazione su un istante preciso.
 
 ## Come si usa
 Trascina col dito (o col mouse) per far girare e inclinare la rosa. Dopo 18 secondi senza tocchi riparte la rotazione automatica. Doppio tocco per rivedere l'animazione dall'inizio.
-
-## Pubblicare su GitHub Pages
-1. Crea un repository (es. `rosa`) e carica tutta la cartella, mantenendo `css/` e `js/` come sono
-2. Settings → Pages → Source: "Deploy from a branch" → `main` / `/ (root)` → Save
-3. Dopo circa un minuto il sito è su `https://TUO-USERNAME.github.io/rosa/`
