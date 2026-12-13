@@ -340,7 +340,7 @@
   let last = 0, lastUpd = performance.now();
 
   /* ───── interazione: trascina per far girare / inclinare la rosa ───── */
-  const IDLE_MS = 18000;                  // dopo 18 s senza tocchi riparte la rotazione automatica
+  const IDLE_MS = 3000;                  // dopo 3s senza tocchi riparte la rotazione automatica
   const AUTO_SPEED = reduced ? 0 : 0.14;  // rad/s
   let dragging = false, lastX = 0, lastY = 0, lastMove = 0, vel = 0, lastTouch = -1e9, autoGain = 1;
   if (FREEZE != null) { rotAng = FREEZE * 0.14; autoGain = 0; }
